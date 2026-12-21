@@ -1,1 +1,1 @@
-# 1st-yeat-collaberation
+# 1st-year-collaboration
